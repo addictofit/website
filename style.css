@@ -14,3 +14,4 @@ h3{font-size:17px;margin:20px 0 6px}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{border:1px solid #d8dee6;padding:6px 8px;text-align:left;vertical-align:top}
 th{background:#eef4fc}
+.langs{font-size:14px;color:var(--muted);margin:0 0 12px}
